@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "installer": "https://github.com/CPMagic-mx/xml-a-contpaq-releases/releases/latest/download/Setup_XMLaCONTPAQ.exe",
+  "notes": "• Nueva interfaz ejecutiva con CustomTkinter.\n• Sistema de licencias Ed25519 por equipo y validación en línea.\n• Datos y pólizas centralizados en C:\\XMLaCONTPAQ\\.\n• Actualizaciones automáticas OTA vía GitHub Releases."
+}
